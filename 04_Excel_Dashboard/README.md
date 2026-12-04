@@ -1,6 +1,6 @@
 # NovaMart Retail Business Performance Analytics — Excel Dashboard
 
-This folder contains the final Excel-based business intelligence and dashboard deliverables for the NovaMart Retail Business Performance Analytics project.
+[Open the final Excel workbook](../07_Portfolio/NovaMart_Retail_Analytics.xlsx) and select **Download raw file** to open it in Excel.
 
 ## Dashboard Objective
 
@@ -8,7 +8,7 @@ Transform validated analytical outputs into an executive-friendly Excel dashboar
 
 ## Dashboard Scope
 
-The Excel dashboard will cover:
+The Excel dashboard covers:
 
 - Executive KPI overview
 - Sales performance
@@ -53,14 +53,7 @@ Supporting analytical outputs:
 
 ## Deliverables
 
-The completed folder will contain:
-
-- Final Excel dashboard workbook
-- Supporting calculation sheets
-- KPI summary
-- Dashboard documentation
-- Final dashboard screenshots
-- Dashboard QA validation
+[Workbook](../07_Portfolio/NovaMart_Retail_Analytics.xlsx) · [KPI definitions](../05_Documentation/05_kpi_definitions.csv) · [QA checks](../05_Documentation/21_final_QA_validation.csv)
 
 ## Workflow
 
