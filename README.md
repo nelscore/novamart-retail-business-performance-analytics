@@ -1,6 +1,8 @@
 # NovaMart Retail Business Performance Analytics
 
-An end-to-end retail business performance analytics case study built with Microsoft Excel, focused on transforming transactional retail data into reliable KPIs, business insights, and management recommendations.
+I analyzed 9,994 retail order lines in Excel to see which products drove sales and which lost money. Of 1,894 products, 306 generated a loss overall. The 20 highest-selling products accounted for 16.9% of revenue.
+
+[Open the Excel workbook](07_Portfolio/NovaMart_Retail_Analytics.xlsx) · [Review product profitability](03_Analysis/08_product_analysis.csv) · [Check revenue concentration](03_Analysis/14_product_pareto.csv)
 
 > **Portfolio Case Study:** NovaMart Retail is a fictional business scenario created for analytical and portfolio demonstration purposes.
 
@@ -125,7 +127,7 @@ Based on the validated analytical outputs:
 - Use controlled tests before concluding that a specific discount level causes better profitability.
 - Integrate actual returns data in a production environment before making return-related decisions.
 
-## Dashboard Preview
+## Excel dashboard
 
 The project includes an Excel-based dashboard covering:
 
@@ -137,9 +139,7 @@ The project includes an Excel-based dashboard covering:
 - Regional Performance
 - Business Insights
 
-Dashboard screenshots are maintained in:
-
-`07_Portfolio/dashboard_screenshots/`
+[Read the portfolio case study (PDF)](07_Portfolio/portfolio_case_study.pdf).
 
 ## Repository Structure
 
@@ -147,7 +147,8 @@ Dashboard screenshots are maintained in:
 01_Project_Control/     Project purpose, workflow, and analytical principles
 02_Data/                Data documentation, source information, and datasets
 03_Analysis/            Validated analytical outputs and advanced analysis
-04_Excel_Dashboard/     Final Excel dashboard workbook
+04_Excel_Dashboard/     Dashboard documentation
 05_Documentation/       Data dictionary, QA, KPI definitions, and documentation
 06_Insights/            Business insights and recommendations
 07_Portfolio/           Portfolio-ready summaries, case study, and dashboard materials
+```
