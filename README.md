@@ -22,6 +22,8 @@ The follow-up compares the **same product ID, product name and region** wherever
 
 For example, the Chromcraft Bull-Nose conference table top in Central earned $111.10 on $653.55 of sales in the lower band (one line). In the higher band it lost $270.13 on $1,176.39 of sales (three lines). That is a margin change from 17.00% to −22.96%. The small counts explain why this item belongs on a review list before anyone changes its price.
 
+**How much repeated evidence is there?** Filter the comparison CSV to groups with at least two lines in each discount band. Only two of the 25 groups remain, both with lower margins in the higher band. Requiring three lines on each side leaves zero groups. That makes the 25 groups useful for selecting cases to inspect, while a blanket pricing rule would rely heavily on one-off sales.
+
 **Decision.** Review these 25 combinations first. For a prospective pilot, compare existing pricing with a revised discount limit on eligible quotes and track total profit, units and quote-to-order conversion. The sample contains completed sales only. Lost quotes, demand after a price change and the reason a discount was offered are unavailable. The other 149 groups lack sales on both sides of the cutoff.
 
 [Discount-band totals](03_Analysis/tables_by_discount.csv) · [All 25 comparisons](03_Analysis/matched_table_margins.csv) · [Matching calculation](03_Analysis/compare_table_margins.py)
