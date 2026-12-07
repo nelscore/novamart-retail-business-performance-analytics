@@ -14,3 +14,4 @@ YoY Profit Growth,Current / prior - 1,Annual profit growth,Growth
 Product Margin %,Product Profit / Product Revenue,Product profitability,Product
 Revenue Contribution %,Entity Revenue / Total Revenue,Revenue share,Concentration
 Cumulative Revenue %,Cumulative ranked revenue / Total Revenue,Pareto concentration,Advanced
+Loss-making product groups,Count product ID/name pairs with sum of recorded profit below zero,Observed losses across all sample years,Product

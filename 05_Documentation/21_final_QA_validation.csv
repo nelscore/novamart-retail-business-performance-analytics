@@ -10,3 +10,6 @@ AOV,458.6146656618087,458.6146656618087,PASS
 Margin,0.12467217240315605,0.12467217240315605,PASS
 Workbook sheet count,22.0,22.0,PASS
 Returns fabricated,0.0,0.0,PASS
+Distinct product IDs,1862,1862,PASS
+Product ID/name pairs,1894,1894,PASS
+Loss-making product pairs at source precision,304,304,PASS
