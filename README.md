@@ -1,10 +1,18 @@
 # NovaMart Retail Business Performance Analytics
 
-I analyzed 9,994 retail order lines in Excel to see which products drove sales and which lost money. Of 1,894 products, 306 generated a loss overall. The 20 highest-selling products accounted for 16.9% of revenue.
+I analyzed 9,994 retail order lines in Excel to see which products drove sales and which lost money. Across 1,894 product ID/name pairs, 304 recorded a loss over 2014–2017. The 20 highest-selling products accounted for 16.9% of revenue.
 
 [Open the Excel workbook](07_Portfolio/NovaMart_Retail_Analytics.xlsx) · [Review product profitability](03_Analysis/08_product_analysis.csv) · [Check revenue concentration](03_Analysis/14_product_pareto.csv)
 
 > **Portfolio Case Study:** NovaMart Retail is a fictional business scenario created for analytical and portfolio demonstration purposes.
+
+## How to check the findings
+
+A row represents one order line. Count distinct order IDs for the 5,009 orders. For products, group by both ID and name: 32 of the 1,862 IDs each appear under two names. Preserve those names until a product master can resolve the ambiguity. Sum recorded profit at source precision before classifying a group as loss-making. Grouping by ID alone gives 299 loss-making IDs. The top-20 revenue share uses the ID/name grouping.
+
+Run `python 05_Documentation/check_product_metrics.py` from the repository root to repeat the calculation against the published order lines and check both product exports. The workbook contains saved summary tables and charts. Editing an order line does not refresh the published summaries.
+
+**First management decision:** Investigate Tables first. This subcategory recorded $206,966 in sales and a $17,725 loss (−8.6% margin). The 129 lines discounted above 20% through 40% accounted for $19,590 in losses, while 72 undiscounted lines generated $13,276 in profit. Compare like-for-like items and regions before testing a targeted pricing change. Track both units and total profit. [Table discount breakdown](03_Analysis/tables_by_discount.csv) · [Rebuild the breakdown](03_Analysis/table_discounts.py). The historical comparison alone cannot predict savings.
 
 ## Business Problem
 
@@ -36,7 +44,7 @@ The original source dataset is not redistributed in this public repository. Repr
 
 ## Tools & Technologies
 
-- **Microsoft Excel** — data cleaning, validation, calculations, pivot tables, KPI analysis, and dashboarding
+- **Microsoft Excel** — data cleaning, validation, summary tables, KPI analysis, and dashboarding
 - **CSV** — structured analytical outputs
 - **GitHub** — project versioning, documentation, and portfolio presentation
 
@@ -113,7 +121,7 @@ Based on the validated analytical outputs:
 - The **West** region leads revenue, while **Central** has the weakest reported regional margin.
 - The top 20 products contribute approximately **16.9% of revenue**, showing meaningful product concentration.
 - The top 20 customers contribute approximately **11.5% of revenue**, indicating measurable customer concentration.
-- **306 of 1,894 products** are loss-making in aggregate, highlighting the need for product-level economic review.
+- **304 of 1,894 product ID/name pairs** are loss-making in aggregate, highlighting the need for product-level economic review.
 - The **0% discount band** has the highest observed profit and margin in the supplied analysis. This is a descriptive association and does not establish causal impact.
 
 ## Business Recommendations
