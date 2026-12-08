@@ -10,7 +10,7 @@ with (root / "02_Data/Cleaned/02_cleaned_dataset.csv").open(encoding="utf-8-sig"
     for row in csv.DictReader(source):
         if row["Sub-Category"] == "Tables":
             bands[row["Discount Band"]].append(row)
-with (root / "03_Analysis/tables_by_discount.csv").open("w", newline="") as output:
+with (root / "03_Analysis/tables_by_discount.csv").open("w", encoding="utf-8", newline="") as output:
     writer = csv.writer(output)
     writer.writerow(["discount_band","order_lines","distinct_orders","sales","profit","profit_margin"])
     total_profit = Decimal(0)

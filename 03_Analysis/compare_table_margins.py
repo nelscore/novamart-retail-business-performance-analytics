@@ -35,7 +35,7 @@ for key, bands in sorted(groups.items()):
     results.append(record)
 
 assert all_lines == 319 and results
-with (root / "03_Analysis/matched_table_margins.csv").open("w", newline="") as output:
+with (root / "03_Analysis/matched_table_margins.csv").open("w", encoding="utf-8", newline="") as output:
     writer = csv.DictWriter(output, fieldnames=results[0], lineterminator="\n")
     writer.writeheader()
     writer.writerows(results)
