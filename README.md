@@ -8,6 +8,8 @@
   <a href="https://github.com/nelscore/novamart-retail-business-performance-analytics/actions/workflows/ci.yml"><img src="https://github.com/nelscore/novamart-retail-business-performance-analytics/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
 </p>
 
+**Portfolio:** [Read the full case study →](https://nelscore.github.io/work/novamart.html) · [LinkedIn](https://www.linkedin.com/in/nelsan-analyst/) · [All case studies](https://nelscore.github.io/#work)
+
 > **Decision in 30 seconds.** Tables generated **$206,966** in sales and lost **$17,725** over four years. A blanket discount cap would be easy to announce. Only **25 product-region groups** have sales on both sides of the 20% cutoff, so the defensible first step is to review those 25 cases — then test any pricing policy on a pilot.
 
 ![Profit margin by discount band](03_Analysis/figures/tables_discount_margin.png)
@@ -106,4 +108,4 @@ The dataset is Tableau's fictional Sample Superstore, derived from the public sa
 
 ---
 
-**Author:** [Nelsan Meher](https://www.linkedin.com/in/nelsan-analyst/) · Data analyst, B.Tech CS 2026 · [GitHub](https://github.com/nelscore)
+**Author:** [Nelsan Meher](https://www.linkedin.com/in/nelsan-analyst/) · Data analyst, B.Tech CS 2026 · [Portfolio](https://nelscore.github.io/) · [GitHub](https://github.com/nelscore)
