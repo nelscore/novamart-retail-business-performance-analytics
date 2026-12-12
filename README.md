@@ -1,5 +1,11 @@
 # NovaMart | Which table discounts deserve a pricing review?
 
+**[Open the interactive pricing dashboard →](https://nelscore.github.io/work/novamart-lab.html)**
+
+[![NovaMart pricing dashboard with margin by discount and a $17,725 loss on table sales](https://nelscore.github.io/work/novamart-preview.png)](https://nelscore.github.io/work/novamart-lab.html)
+
+Filter 319 order lines by year, region and segment. Compare the same product in the same region, test discount caps under different volume assumptions and export the results. The simulator is a scenario tool. Customer demand after a price change is unknown.
+
 <p>
   <img src="https://img.shields.io/badge/Excel-22--sheet%20workbook-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel workbook" />
   <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12" />
